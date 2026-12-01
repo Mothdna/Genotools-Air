@@ -1,0 +1,30 @@
+# 大文件与本地数据不要进仓库
+*.bam
+*.bai
+*.bed
+*.bim
+*.fam
+*.ped
+*.map
+*.snp
+*.ind
+*.geno
+*.tgeno
+*.anno
+*.vcf
+*.vcf.gz
+*.zip
+*.gz
+*.npy
+*.RData
+*.rds
+
+# 本地验证输出
+qc*.smiss
+qc*.vmiss
+qc*.afreq
+qc*.frq
+qc*.log
+qc*.nosex
+_site/
+.DS_Store
